@@ -1,0 +1,188 @@
+/* Navbar & Header */
+.dm-navbar {
+  background-color: var(--dm-soft-white);
+  border-bottom: 1px solid var(--dm-warm-beige);
+  box-shadow: var(--dm-shadow-sm);
+}
+
+.dm-brand-title {
+  font-weight: 700;
+  color: var(--dm-dark-green);
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.dm-hero {
+  background: linear-gradient(135deg, var(--dm-light-sage) 0%, var(--dm-warm-cream) 100%);
+  border-bottom: 1px solid var(--dm-warm-beige);
+  padding: 4rem 0;
+}
+
+/* Dashboard Layout & Sidebar */
+.dm-dashboard-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--dm-warm-cream);
+}
+
+.dm-sidebar {
+  width: 260px;
+  background-color: var(--dm-dark-green);
+  color: var(--dm-soft-white);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.dm-sidebar-brand {
+  padding: 1.25rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.dm-sidebar-nav {
+  padding: 1rem 0.75rem;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.dm-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+  border-radius: var(--dm-radius-sm);
+  margin-bottom: 0.25rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.dm-sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--dm-soft-white);
+}
+
+.dm-sidebar-link.active {
+  background-color: var(--dm-primary-green);
+  color: var(--dm-soft-white);
+  font-weight: 600;
+}
+
+.dm-main-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dm-topbar {
+  background-color: var(--dm-soft-white);
+  border-bottom: 1px solid var(--dm-warm-beige);
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Stat Cards */
+.dm-stat-card {
+  background-color: var(--dm-soft-white);
+  border: 1px solid var(--dm-warm-beige);
+  border-radius: var(--dm-radius-md);
+  padding: 1.25rem;
+  height: 100%;
+  box-shadow: var(--dm-shadow-sm);
+}
+
+.dm-stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--dm-dark-green);
+  line-height: 1.2;
+}
+
+.dm-stat-label {
+  font-size: 0.85rem;
+  color: var(--dm-muted-gray);
+  font-weight: 500;
+}
+
+/* Donation Progress Timeline */
+.dm-timeline {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dm-timeline::before {
+  content: '';
+  position: absolute;
+  top: 16px;
+  left: 8%;
+  right: 8%;
+  height: 3px;
+  background-color: var(--dm-warm-beige);
+  z-index: 0;
+}
+
+.dm-timeline-step {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  flex: 1;
+  padding: 0 4px;
+}
+
+.dm-timeline-dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--dm-soft-white);
+  border: 3px solid var(--dm-warm-beige);
+  color: var(--dm-muted-gray);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+
+.dm-timeline-step.completed .dm-timeline-dot {
+  background-color: var(--dm-primary-green);
+  border-color: var(--dm-primary-green);
+  color: var(--dm-soft-white);
+}
+
+.dm-timeline-step.current .dm-timeline-dot {
+  background-color: var(--dm-dark-green);
+  border-color: var(--dm-soft-orange);
+  color: var(--dm-soft-white);
+}
+
+.dm-timeline-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--dm-dark-charcoal);
+  display: block;
+}
+
+/* Footer */
+.dm-footer {
+  background-color: var(--dm-dark-green);
+  color: rgba(255, 255, 255, 0.85);
+  padding: 2.5rem 0 1.5rem;
+}
+
+.dm-footer a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.dm-footer a:hover {
+  color: var(--dm-soft-white);
+  text-decoration: underline;
+}

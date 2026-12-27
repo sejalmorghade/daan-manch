@@ -1,0 +1,30 @@
+:root {
+  /* Primary Brand Colors */
+  --dm-primary-green: #52796F;
+  --dm-dark-green: #354F52;
+  --dm-warm-cream: #F7F5EF;
+  --dm-soft-white: #FFFFFF;
+  --dm-light-sage: #E8EFEB;
+
+  /* Secondary Brand Colors */
+  --dm-warm-beige: #E9E1D2;
+  --dm-soft-orange: #D99A63;
+  --dm-muted-brown: #8C735B;
+  --dm-dark-charcoal: #2D3436;
+  --dm-muted-gray: #6C757D;
+
+  /* Status Colors */
+  --dm-status-pending: #D99A2B;
+  --dm-status-approved: #198754;
+  --dm-status-rejected: #DC3545;
+  --dm-status-suspended: #6C757D;
+  --dm-status-progress: #0D6EFD;
+
+  /* Typography & Radii */
+  --dm-font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --dm-radius-sm: 6px;
+  --dm-radius-md: 10px;
+  --dm-radius-lg: 12px;
+  --dm-shadow-sm: 0 2px 8px rgba(45, 52, 54, 0.06);
+  --dm-shadow-md: 0 4px 16px rgba(45, 52, 54, 0.08);
+}
